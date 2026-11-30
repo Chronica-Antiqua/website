@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="candle" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#332315" />
+      <stop offset="55%" stop-color="#1a140e" />
+      <stop offset="100%" stop-color="#0d0a08" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#candle)" />
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#c89f62" stroke-width="1.5" stroke-opacity="0.55" />
+  <rect x="46" y="46" width="1108" height="538" fill="none" stroke="#c89f62" stroke-width="0.8" stroke-opacity="0.3" />
+  <text x="600" y="210" text-anchor="middle" fill="#c89f62" font-family="Georgia, serif" font-size="22" letter-spacing="8">
+    CURATED DIGITAL LITERARY ARCHIVE
+  </text>
+  <text x="600" y="310" text-anchor="middle" fill="#f5ebd6" font-family="Georgia, serif" font-size="68" letter-spacing="10">
+    CHRONICA ANTIQUA
+  </text>
+  <text x="600" y="380" text-anchor="middle" fill="#d4aa6a" font-family="serif" font-size="34" letter-spacing="14">
+    古典編年史
+  </text>
+  <line x1="420" y1="430" x2="780" y2="430" stroke="#963232" stroke-width="2" />
+  <text x="600" y="485" text-anchor="middle" fill="#b8a68c" font-family="serif" font-size="22" letter-spacing="2">
+    橫跨中世紀至十九世紀的古典文學數位典藏館
+  </text>
+</svg>
