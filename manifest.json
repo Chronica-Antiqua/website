@@ -1,0 +1,22 @@
+{
+  "name": "Chronica Antiqua 古典編年史",
+  "short_name": "古典編年史",
+  "description": "橫跨中古世紀至十九世紀的古典文學雙語數位典藏",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#14100c",
+  "theme_color": "#14100c",
+  "icons": [
+    {
+      "src": "/img/logo-nav.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo-crest.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
